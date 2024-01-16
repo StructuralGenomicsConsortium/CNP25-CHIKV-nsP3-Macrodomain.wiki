@@ -7,7 +7,7 @@ Here are the The co-crystal structure of CHIKV nsP3MD with ADP-ribose and The co
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/64bf9f78-89b3-4d88-9816-ae92d48853da)
 
-All fragments that formed co-crystal structures with nsP3MD are shown as following:
+All fragments that formed co-crystal structures with nsP3MD are shown as following [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7822648/)::
 ![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/c834c00f-7742-4bc8-9080-c8ece986ac95)
 
 
