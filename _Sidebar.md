@@ -6,14 +6,11 @@
 
 [[Origins of this Project]]
 
-[[CHIKV-nsP3-Macrodomain]]
+[[What is Known]]
 
 [[Fragment screening]]
 
 ### Structure-Activity Relationships
-
-[[What is Known]]
-
 
 [[Biological Data Not Yet Incorporated into this Wiki]]
 
