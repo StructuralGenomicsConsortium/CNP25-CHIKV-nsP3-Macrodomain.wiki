@@ -2,9 +2,7 @@ The CHIKV biology is still complicated to be understood, in particular the funct
 These fragments have a similar scaffold, 2-pyrimidone-4-carboxylic acid, and are specifically bound to the ADP-ribose binding site of nsP3MD. Another core scaffold shared by other fragments hits was 2-oxo-5,6-benzopyrimidine-4-carboxylic acid which exhibited anti-CHIKV activity with an IC50 of 23 μM. 
 The fragment-based drug discovery approach is essential to develop a specific and potent nsP3 inhibitor of CHIKV viral replication based on fragments as a starting point, starts with the identification of fragments or low molecular weight compounds that generally bind with weak affinity to the target of interest. The fragments that form high quality interactions are then optimized to lead compounds with high affinity and selectivity. The starting point for the Zhang et al was the 2-pyrimidone-4-carboxylic acid scaffold in which In silico studies suggested as an important core that could also bind to the macrodomains of other alphaviruses and coronaviruses and thus, have potential pan-antiviral activity [1].
 
-Here are the The co-crystal structure of CHIKV nsP3MD with ADP-ribose and The co-crystal structure of CHIKV nsP3MD with SRI-40582 respectively [1]
-
-(https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7822648/):
+Here are the The co-crystal structure of CHIKV nsP3MD with ADP-ribose and The co-crystal structure of CHIKV nsP3MD with SRI-40582 respectively [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7822648/):
 ![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/61b33be7-07ec-42f5-b96c-07a14974430e)
 
 
