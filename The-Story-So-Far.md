@@ -11,3 +11,5 @@ Here are a few fragments have been identified so far:
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/53d0a4f8-1535-44b8-858d-53cb852dee87)
 
+We will have a meeting today 5th Feb 2024 (computational/ medicinal chemists and DLS team) to discuss the compounds screening/ triage.
+
