@@ -9,7 +9,7 @@ Here are a few fragments have been identified so far by DLS team in nucleotide b
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/53d0a4f8-1535-44b8-858d-53cb852dee87)
 
-You can also see other few fragments which have also been identified by DLS team in different sites of CHIKV nsp3 macrodomain [here](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/blob/main/General%20data)
+You can also see other few fragments which have also been identified by DLS team in different sites of CHIKV nsp3 macrodomain[Target meeting's slides-7 Dec 2023](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki/Sources-of-Data)
 
 
 A kick-off meeting was held [Feb 5th 2024](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/1) to discuss the compounds screening and triage.
