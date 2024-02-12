@@ -1,6 +1,6 @@
 The starting point for the project is the dataset derived from a fragment screen vs the macrodomain carried out at the Diamond Light Source by Daren Fearon and Jasmin Aschenbrenner in late 2023. The data are being refined (January 2024).
 
-The aim of the project is to use these fragments to design a chemical probe binding to the CHIKV nsp3 macrodomain, particularly to ADP-Ribose  site in where the substrate binds and where the active site residue(s) are located. 
+The aim of the project is to use these fragments to design a chemical probe binding to the CHIKV nsp3 macrodomain, particularly to ADP-Ribose  site in where the substrate binds and where the active site residue(s) are located. This enzyme is a promising antiviral target because catalytic mutations render viruses nonpathogenic.
 
 By finding molecules with high affinity for this site, the substrate wouldn't be able to bind and no reaction would occur. 
 
