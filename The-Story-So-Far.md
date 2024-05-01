@@ -9,7 +9,8 @@ Here are a few fragments have been identified so far by DLS team in nucleotide b
 You can also see other few fragments which have also been identified by DLS team in different sites of CHIKV nsp3 macrodomain[Target meeting's slides-7 Dec 2023](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki/Sources-of-Data)
 
 A kick-off meeting was held [Feb 5th 2024](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/1) to discuss the compounds screening and triage.
-The UCL team visited Diamond house on 22nd March 2024 to discuss the possibility to use the DLS tools for Fragment merged compounds design, the agreement took place and the curation of several compounds sets was carried out and led to nominate 85 compounds for purchase [see here](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/files/15178796/Quote_1850045_EUR.xlsx)
+The UCL team visited Diamond house on 22nd March 2024 to discuss the possibility to use the DLS tools for Fragment merged compounds design, the agreement took place and the curation of several compounds sets was carried out and led to nominate 85 compounds for purchase [see here](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/files/15178796/Quote_1850045_EUR.xlsx) 
+from REAL-ENAMINE on 24th April 2024 and to be shipped to Diamond for testing.
 
 On 15th April 2024, the DLS team visited us at UCL to discuss different aspects of the project, particularly the automated chemistry for a big number of analogues to be done in Diamond house.
 
