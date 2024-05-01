@@ -2,12 +2,16 @@ The starting point for the project is the dataset derived from a fragment screen
 
 The aim of the project is to use these fragments to design a chemical probe binding to the CHIKV nsp3 macrodomain, particularly to ADP-Ribose  site in where the substrate binds and where the active site residue(s) are located. This enzyme is a promising antiviral target because catalytic mutations render viruses nonpathogenic [1](https://doi.org/10.1128/mbio.01721-16), [2](https://doi.org/10.1128/jvi.02596-14), [3](https://doi.org/10.1128/jvi.02082-08). By finding molecules with high affinity for this site, the substrate wouldn't be able to bind and no reaction would occur. 
 
-Here are a few fragments have been identified so far by DLS team in nucleotide binding site of CHIKV nsp3 macrodomain:
+Here are a few fragments have been identified so far by DLS team in nucleotide binding site of CHIKV nsp3 macrodomain: The images taken from our collaborator (DLS team) presentation. 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/53d0a4f8-1535-44b8-858d-53cb852dee87)
 
 You can also see other few fragments which have also been identified by DLS team in different sites of CHIKV nsp3 macrodomain[Target meeting's slides-7 Dec 2023](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki/Sources-of-Data)
 
-
 A kick-off meeting was held [Feb 5th 2024](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/1) to discuss the compounds screening and triage.
+The UCL team visited Diamond house on 22nd March 2024 to discuss the possibility to use the DLS tools for Fragment merged compounds design, the agreement took place and the curation of several compounds sets was carried out and led to nominate 85 compounds for purchase [see here](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/files/15178796/Quote_1850045_EUR.xlsx)
+
+On 15th April 2024, the DLS team visited us at UCL to discuss different aspects of the project, particularly the automated chemistry for a big number of analogues to be done in Diamond house.
+
+
 
