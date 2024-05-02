@@ -8,7 +8,7 @@
 
 [[What is Known]]
 
-[[Fragment screening]]
+[[Fragment soaking]]
 
 ### Structure-Activity Relationships
 
