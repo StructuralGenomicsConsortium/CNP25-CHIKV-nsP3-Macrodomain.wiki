@@ -1,4 +1,14 @@
-* All the fragment screening has been carried out by DLS team at Diamond house, UK.
+* All the fragment soaking has been carried out by DLS team at Diamond house, UK.
+* Fragments soaked: 1385 (DSi-Poised Library, Minifrags, Fraglites, Peplites, York 3D, SpotXplorer, Enamine Essential Fragments)
+		
+* Datasets successfully collected and processed: 1082 datasets
+* Hit identification: 109 fragment hits (66 in active site, 43 in sub-sites close to the active site)
+* PoseButcher site analysis:
+1- Ribose-binding site: 42 observations
+2- Phosphate-binding site: 26 observations
+3-Oxyanion site: 61 observations
+4- Adenine site: 188 observations
+
 * All the fragments uploaded on [Fragalysis](http://cimfr.csircentral.net/7/). 
 * The specific link for this project is [here](https://fragalysis.diamond.ac.uk/viewer/react/projects/126/121).
 The Fragalysis links for curation of several compounds set related to Hadia's curation are here:
