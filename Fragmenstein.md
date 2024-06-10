@@ -1,0 +1,2 @@
+Fragmenstein is a software (tool) used by DLS team in this project to suggest fragment merged compounds.
+To know more about this software, read [here](https://github.com/matteoferla/Fragmenstein?tab=readme-ov-file#readme)
