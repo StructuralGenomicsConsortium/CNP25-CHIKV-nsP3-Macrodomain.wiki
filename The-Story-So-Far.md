@@ -6,8 +6,9 @@ Here are a few fragments have been identified so far by DLS team in nucleotide b
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/53d0a4f8-1535-44b8-858d-53cb852dee87)
 
-Using Fragmenstein and Knitwork generated various sets of merged compounds binding to different sits of the protein target
-[see the following picture](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/2e149b8f-b2e9-408e-aa50-e6cb19417c0e)
+Using Fragmenstein and Knitwork generated various sets of merged compounds binding to different sits of the protein target, see the following picture:
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/assets/133207721/99330360-69e4-42b7-b4a5-5fe9a57418f6)
 
 
 You can also see other few fragments which have also been identified by DLS team in different sites of CHIKV nsp3 macrodomain[Target meeting's slides-7 Dec 2023](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/wiki/Sources-of-Data)
