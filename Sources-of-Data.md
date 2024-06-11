@@ -9,3 +9,4 @@ Target meeting's slides (7 Dec 2023) [20231207 DLS CHIKV Macrodomain.pptx](https
 [USP - expression and purification macrodomain instructions by A Godoy.docx](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/files/13932923/USP.-.expression.and.purification.macrodomain.instructions.by.A.Godoy.docx)
 
 [USP - genes - DNA.docx](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/files/13932924/USP.-.genes.-.DNA.docx)
+[20240510 Fragment datasets.xlsx](https://github.com/user-attachments/files/15787885/20240510.Fragment.datasets.xlsx)
