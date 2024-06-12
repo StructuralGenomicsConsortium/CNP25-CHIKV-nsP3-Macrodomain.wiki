@@ -17,6 +17,7 @@ A kick-off meeting was held [Feb 5th 2024](https://github.com/StructuralGenomics
 The UCL team visited Diamond house on 22nd March 2024 to discuss the possibility to use the DLS tools for Fragment merged compounds design, the agreement took place and the curation of several compounds sets was carried out and led to nominate 85 compounds for purchase [see here](https://github.com/user-attachments/files/15787871/20240523.catalogue.compounds.xlsx)
 
 from REAL-ENAMINE on 24th April 2024 and to be shipped to Diamond for testing.
+354 compounds were shortlisted for RAC.
 
 On 15th April 2024, the DLS team visited us at UCL to discuss different aspects of the project, particularly the automated chemistry for a big number of analogues to be done in Diamond house.
 
