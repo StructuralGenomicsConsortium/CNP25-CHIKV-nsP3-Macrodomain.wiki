@@ -1,8 +1,8 @@
-* All the fragment soaking has been carried out by DLS team at Diamond house, UK.
+* The crystallographic fragment screen against the CHIKV nsP3 macrodomain has been carried out by Jasmin Aschenbrenner (XChem) at Diamond Light Source, UK.
 * Fragments soaked: 1385 (DSi-Poised Library, Minifrags, Fraglites, Peplites, York 3D, SpotXplorer, Enamine Essential Fragments)
 		
 * Datasets successfully collected and processed: 1082 datasets
-* Hit identification: 109 fragment hits (66 in active site, 43 in sub-sites close to the active site)
+* Hit identification: 109 fragment hits (66 in the ADPr-binding site, 43 in sub-sites close to the ADPr-binding site)
 * PoseButcher site analysis:
 1- Ribose-binding site: 42 observations
 2- Phosphate-binding site: 26 observations
