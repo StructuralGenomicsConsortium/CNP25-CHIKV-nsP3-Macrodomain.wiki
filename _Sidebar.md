@@ -8,13 +8,13 @@
 
 [[What is Known]]
 
-### Crystallographic fragment screen of CHIKV nsP3 macrodomain
+### Crystallographic Fragment Screen of CHIKV nsP3 macrodomain
 
-[[Construct and protein production]]
+[[Construct and Protein Production]]
 
 [[Crystallisation of CHIKV nsP3 macrodomain]]
 
-[[Fragment soaking]]
+[[Fragment Soaking]]
 
 ### Fragment elaboration
 
