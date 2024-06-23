@@ -14,7 +14,7 @@
 
 [[Crystallisation of CHIKV nsP3 macrodomain]]
 
-[[Fragment Soaking]]
+[[Fragment Screen and Data Analysis]]
 
 ### Fragment elaboration
 
