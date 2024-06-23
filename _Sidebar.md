@@ -10,9 +10,9 @@
 
 ### Crystallographic fragment screen of CHIKV nsP3 macrodomain
 
-[[Fragmenstein]]
-
 [[Fragment soaking]]
+
+[[Fragmenstein]]
 
 ### Structure-Activity Relationships
 
