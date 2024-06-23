@@ -1,4 +1,10 @@
-* The crystallographic fragment screen against the CHIKV nsP3 macrodomain has been carried out by Jasmin Aschenbrenner (XChem) at Diamond Light Source, UK.
+The crystallographic fragment screen against the CHIKV nsP3 macrodomain was carried out by Jasmin Aschenbrenner (XChem) at Diamond Light Source, UK.
+
+We screened 1385 fragments from the [DSi-Poised Library](https://doi.org:10.1039/c5sc03115j), [Minifrags](https://doi.org:10.1016/j.drudis.2019.03.009), Fraglites41, Peplites42, York 3D43, SpotXplorer44, and Essential Fragment Library (Enamine). Fragments were soaked into drops containing CHIKV Mac crystals at 25 % (v/v) using acoustic dispensing45 with an Echo 650 liquid handler (Labcyte). After incubation for 1-3 h at 20°C, crystals were harvested and cryo-cooled in liquid nitrogen without additional cryoprotectant. 
+Data was collected at the I04-1 beamline (Diamond Light Source, UK) at 100 K and automatically processed with Diamond Light Source’s autoprocessing pipelines using XDS46 and either xia247, autoPROC48 or DIALS49 with the default settings (is this accurate??). 
+Analysis of fragment binding was done using the XChemExplorer50. Electron density maps were generated with Dimple51, ligand restraints were calculated with GRADE (ref) and ligand-binding events were identified using PanDDA252. Ligands were modelled into PanDDA2-calculated event maps using its autobuild function52 or manually using Coot53, and structures were refined by ensemble-refinement of ligand-free and ligand-bound states54 using Refmac55. 
+Coordinates, structure factors and PanDDA2 event maps for the ground-state and ligand-bound CHIKV Mac structures discussed here are deposited in the Protein Data Bank (group deposition G_1002292). 
+
 * Fragments soaked: 1385 (DSi-Poised Library, Minifrags, Fraglites, Peplites, York 3D, SpotXplorer, Enamine Essential Fragments)
 		
 * Datasets successfully collected and processed: 1082 datasets
