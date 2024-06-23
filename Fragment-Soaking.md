@@ -1,11 +1,13 @@
 The crystallographic fragment screen against the CHIKV nsP3 macrodomain was carried out by Jasmin Aschenbrenner (XChem) at Diamond Light Source, UK.
 
 We screened 1385 fragments from the [DSi-Poised Library](https://doi.org/10.1039/C5SC03115J), [Minifrags](https://doi.org/10.1016/j.drudis.2019.03.009), [Fraglites](https://doi.org/10.1021/acs.jmedchem.9b00304), [Peplites](https://doi.org/10.1038/s41467-020-18709-w), [York 3D](https://doi.org/10.1002/chem.202001123), [SpotXplorer](https://doi.org/10.1038/s41467-021-23443-y), and Essential Fragment Library (Enamine). Fragments were soaked into drops containing CHIKV Mac crystals at 25 % (_v/v_) using [acoustic dispensing](https://doi.org/10.1107/S205979831700331X) with an Echo 650 liquid handler (Labcyte). After incubation for 1-3 h at 20°C, crystals were harvested and cryo-cooled in liquid nitrogen without additional cryoprotectant. 
-Data was collected at the I04-1 beamline (Diamond Light Source, UK) at 100 K and automatically processed with Diamond Light Source’s autoprocessing pipelines using XDS46 and either xia247, autoPROC48 or DIALS49 with the default settings. 
-Analysis of fragment binding was done using the XChemExplorer50. Electron density maps were generated with Dimple51, ligand restraints were calculated with GRADE (ref) and ligand-binding events were identified using PanDDA252. Ligands were modelled into PanDDA2-calculated event maps using its autobuild function52 or manually using Coot53, and structures were refined by ensemble-refinement of ligand-free and ligand-bound states54 using Refmac55. 
-Coordinates, structure factors and PanDDA2 event maps for the ground-state and ligand-bound CHIKV Mac structures discussed here are deposited in the Protein Data Bank (group deposition G_1002292). 
 
-* Fragments soaked: 1385 (DSi-Poised Library, Minifrags, Fraglites, Peplites, York 3D, SpotXplorer, Enamine Essential Fragments)
+Data was collected at the I04-1 beamline (Diamond Light Source, UK) at 100 K and automatically processed with Diamond Light Source’s autoprocessing pipelines using [XDS](https://doi.org/10.1107/S0907444909047337) and either [xia2](https://doi.org/10.1107/S0907444913015308), [autoPROC](https://doi.org/10.1107/S0907444911007773) or [DIALS](https://doi.org/10.1107/S2059798317017235) with the default settings. 
+
+Analysis of fragment binding was done using the [XChemExplorer](https://doi.org:doi:10.1107/S2059798316020234). Electron density maps were generated with [Dimple](https://doi.org/10.1107/S0108767313097419), ligand restraints were calculated with GRADE (ref) and ligand-binding events were identified using PanDDA2 (ref). Ligands were modelled into PanDDA2-calculated event maps using its autobuild function (ref) or manually using [Coot](https://doi.org/10.1107/S0907444910007493), and structures were refined by [ensemble-refinement](https://doi.org/10.1107/S2059798317003412) of ligand-free and ligand-bound states using [Refmac](https://doi.org/10.1107/S0907444996012255). 
+
+Coordinates, structure factors and PanDDA2 event maps for the ground-state and 109 ligand-bound CHIKV Mac structures are deposited in the Protein Data Bank (group deposition [G_1002294](https://www.rcsb.org/search/structure?q=pdbx_deposit_group.group_id:G_1002294)). 
+
 		
 * Datasets successfully collected and processed: 1082 datasets
 * Hit identification: 109 fragment hits (66 in the ADPr-binding site, 43 in sub-sites close to the ADPr-binding site)
