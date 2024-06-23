@@ -1,4 +1,4 @@
-The crystallographic fragment screen against the CHIKV nsP3 macrodomain was carried out by Jasmin Aschenbrenner (XChem) at Diamond Light Source, UK.
+The crystallographic fragment screen against the CHIKV nsP3 macrodomain was carried out by Jasmin Aschenbrenner ([XChem](https://www.diamond.ac.uk/Instruments/Mx/Fragment-Screening.html)) at Diamond Light Source, UK.
 
 We screened 1385 fragments from the [DSi-Poised Library](https://doi.org/10.1039/C5SC03115J), [Minifrags](https://doi.org/10.1016/j.drudis.2019.03.009), [Fraglites](https://doi.org/10.1021/acs.jmedchem.9b00304), [Peplites](https://doi.org/10.1038/s41467-020-18709-w), [York 3D](https://doi.org/10.1002/chem.202001123), [SpotXplorer](https://doi.org/10.1038/s41467-021-23443-y), and Essential Fragment Library (Enamine). Fragments were soaked into drops containing CHIKV Mac crystals at 25 % (_v/v_) using [acoustic dispensing](https://doi.org/10.1107/S205979831700331X) with an Echo 650 liquid handler (Labcyte). After incubation for 1-3 h at 20°C, crystals were harvested and cryo-cooled in liquid nitrogen without additional cryoprotectant. 
 
