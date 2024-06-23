@@ -16,6 +16,8 @@
 
 [[Fragment soaking]]
 
+### Fragment elaboration
+
 [[Fragmenstein]]
 
 ### Structure-Activity Relationships
