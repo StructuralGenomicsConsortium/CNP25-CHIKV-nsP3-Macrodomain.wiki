@@ -16,7 +16,7 @@
 
 [[Fragment Screen and Data Analysis]]
 
-### Fragment elaboration
+### Fragment Elaboration
 
 [[Fragmenstein]]
 
