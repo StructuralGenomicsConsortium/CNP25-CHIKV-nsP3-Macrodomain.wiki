@@ -18,6 +18,8 @@
 
 ### Fragment Elaboration
 
+[[Fast Forward Fragment Approach]]
+
 [[Fragmenstein]]
 
 ### Structure-Activity Relationships
