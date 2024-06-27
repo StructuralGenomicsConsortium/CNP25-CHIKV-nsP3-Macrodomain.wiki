@@ -22,6 +22,10 @@
 
 [[Fragmenstein]]
 
+### Assays
+
+[[Grating-coupled interferometry (GCI)]]
+
 ### Structure-Activity Relationships
 
 [[Biological Data Not Yet Incorporated into this Wiki]]
