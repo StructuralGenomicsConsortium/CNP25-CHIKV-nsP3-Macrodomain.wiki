@@ -19,5 +19,7 @@ The UCL team visited Diamond Light Source on 22nd March 2024 to discuss the poss
 
 On 15th April 2024, the XChem team visited us at UCL to discuss different aspects of the project, particularly the automated chemistry for a big number of analogues to be done at RCaH.
 
+We are now waiting for receiving the Data refinement from the DLS team and the Biophysical assay results. 
+
 
 
