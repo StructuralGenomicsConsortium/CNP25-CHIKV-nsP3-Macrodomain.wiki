@@ -20,7 +20,7 @@
 
 [[Fast Forward Fragment Approach]]
 
-[[Fragmenstein]]
+[[Algorithmic Fragment Elaboration]]
 
 [[Catalogue compounds]]
 
