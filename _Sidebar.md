@@ -22,7 +22,7 @@
 
 [[Algorithmic Fragment Elaboration]]
 
-[[Catalogue compounds]]
+[[Catalogue Compounds]]
 
 [[Other Approaches]]
 
