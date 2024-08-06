@@ -6,3 +6,14 @@ We reviewed the generated fragment merges regarding their potential interactions
 
 
 These compounds were ordered as crudes and pures from Enamine for binding analysis by high-throughput crystallography and GCI. 
+
+### Crystallography
+
+Binding could be detected for 10 of the 85 'catalogue compounds'. 
+
+
+
+
+
+### GCI
+
