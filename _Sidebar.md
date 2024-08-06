@@ -22,6 +22,8 @@
 
 [[Fragmenstein]]
 
+[[Catalogue compounds]]
+
 ### Assays
 
 [[Grating-coupled interferometry (GCI)]]
