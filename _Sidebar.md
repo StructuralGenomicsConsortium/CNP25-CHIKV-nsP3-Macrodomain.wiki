@@ -16,13 +16,15 @@
 
 [[Fragment Screen and Data Analysis]]
 
-### Fragment Elaboration
+### Fragment Progression
 
 [[Fast Forward Fragment Approach]]
 
 [[Algorithmic Fragment Elaboration]]
 
 [[Catalogue compounds]]
+
+[[Other Approaches]]
 
 ### Assays
 
