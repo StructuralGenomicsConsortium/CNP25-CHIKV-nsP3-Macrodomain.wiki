@@ -5,7 +5,7 @@ We reviewed the generated fragment merges regarding their potential interactions
 ![85cataloguecompounds_2](https://github.com/user-attachments/assets/4aa18b9f-dfd3-4f94-8674-ba71b552982a)
 
 
-These compounds were ordered as crudes and pures from Enamine for binding analysis by high-throughput crystallography and GCI. 
+These compounds were ordered as crudes and pures (only 79 out of 85 were made) from Enamine for binding analysis by high-throughput crystallography and GCI. 
 
 ### Crystallography
 
