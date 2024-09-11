@@ -1,6 +1,10 @@
 The starting point for the project is the dataset derived from a crystallographic fragment screen vs the Chikungunya (CHIKV) nsP3 macrodomain carried out by Jasmin Aschenbrenner and Daren Fearon from the XChem team at Diamond Light Source in late 2023. 
 
-The aim of the project is to use these fragments to design a chemical probe binding to the CHIKV nsP3 macrodomain, particularly to the substrate (ADP-ribose) binding site including the catalytic residues. This enzyme is a promising antiviral target because catalytic mutations render viruses nonpathogenic [1](https://doi.org/10.1128/mbio.01721-16), [2](https://doi.org/10.1128/jvi.02596-14), [3](https://doi.org/10.1128/jvi.02082-08). By finding molecules with high affinity for this site, the substrate wouldn't be able to bind and no reaction would occur. 
+The aim of the project is to use these fragments to design a chemical probe binding to the CHIKV nsP3 macrodomain, particularly to the substrate (ADP-ribose) binding site including the catalytic residues. This enzyme is a promising antiviral target because catalytic mutations render viruses nonpathogenic [1](https://doi.org/10.1128/mbio.01721-16), [2](https://doi.org/10.1128/jvi.02596-14), [3](https://doi.org/10.1128/jvi.02082-08). By finding molecules with high affinity for this site, the substrate wouldn't be able to bind and no reaction would occur so our aim is to inhibit the ADP-ribosylhydrolase activity of Chikungunya virus macrodomain not to kill the virus itself.
+
+The importance of the macrodomain (MD)as a novel pharmaceutical target comes from its essential role in reading and earsing ADP-ribolysation [4](https://www.sciencedirect.com/science/article/pii/S0001706X19317036#bib0011), [5](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7822648/), [6](https://www.biorxiv.org/content/10.1101/2024.08.19.608619v1.full.pdf), [7](https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.3c02451) because it possesses broad hydrolase activity towards mono-ADP-ribosylated (MAR) substrates of the mono-ADP-ribosyltransferases and it binds to the DNA, RNA as well [8](https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1011614), [9](https://www.pnas.org/doi/full/10.1073/pnas.1621485114)
+
+The macrodomain (MD) hydrolase activity specifically removes the mono-ADP-ribose (MAR) moiety from the lysine residues in substrate proteins, therefore the inhibition of MAR hydrolase activity and ADP-ribose binding will slow the viral replication [10](https://pubmed.ncbi.nlm.nih.gov/33835811/) and reduce the virus virulence. MD is also involved in the polyprotein processing, replication compartment formation and replication-transcription complex formation [11](https://www.nature.com/articles/s41467-023-39709-6)
 
 Here are a few fragments that have been identified so far by XChem which bind to the adenosine site of CHIKV nsP3 macrodomain: The images taken from our collaborator (XChem team) presentation. 
 
@@ -19,7 +23,9 @@ The UCL team visited Diamond Light Source on 22nd March 2024 to discuss the poss
 
 On 15th April 2024, the XChem team visited us at UCL to discuss different aspects of the project, particularly the automated chemistry for a big number of analogues to be done at RCaH.
 
-We are now waiting for receiving the Data refinement from the DLS team and the Biophysical assay results. 
+The data of the crystallography studies which carried out by Diamond Light Source (DLS) team have been [released](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/5) in August 2024 and we are awaiting for the remaining data of other biophysical studies (GCI and TSA) which are carried out by  Wenjie Chen- UCL team and antiviral assay which is carried out by our collaborator's team at University of North Carolina (UNC):  Marcia Sanders and [Jack Sears (antiviral assay development)](https://www.med.unc.edu/microimm/directory/jack-sears/).
+
+
 
 
 
