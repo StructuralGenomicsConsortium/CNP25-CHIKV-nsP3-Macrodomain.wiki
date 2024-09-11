@@ -23,7 +23,7 @@ The UCL team visited Diamond Light Source on 22nd March 2024 to discuss the poss
 
 On 15th April 2024, the XChem team visited us at UCL to discuss different aspects of the project, particularly the automated chemistry for a big number of analogues to be done at RCaH.
 
-The data of the crystallography studies which carried out by Diamond Light Source (DLS) team have been [released](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/5) in August 2024 and we are awaiting for the remaining data of other biophysical studies (GCI and TSA) which are carried out by  Wenjie Chen- UCL team and antiviral assay which is carried out by our collaborator's team at University of North Carolina (UNC):  Marcia Sanders and [Jack Sears (antiviral assay development)](https://www.med.unc.edu/microimm/directory/jack-sears/).
+The data of the crystallography studies which carried out by Diamond Light Source (DLS) team have been [released](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/5) in August 2024 and we are awaiting for the remaining data of other biophysical studies (GCI and TSA) which are carried out by  Wenjie Chen- UCL team and antiviral assay which is carried out by our collaborator's team at University of North Carolina (UNC):  Marcia Sanders and Jack Sears.
 
 
 
