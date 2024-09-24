@@ -26,4 +26,4 @@ a) Co-crystal structure of CHIKV nsPMD-SRI-43750 (PDB ID: 6W8M). b) Docking mode
 
 # Other Campaigns Against Viral Macrodomains
 
-Discovery of 2-Amide-3-methylester Thiophenes that Target SARS-CoV-2 Mac1 and Repress Coronavirus Replication, Validating Mac1 as an Antiviral Target, Wazir et al., J. Med. Chem. 2024, 67, 8, 6519–6536 (10.1021/acs.jmedchem.3c02451)
+[Discovery of 2-Amide-3-methylester Thiophenes that Target SARS-CoV-2 Mac1 and Repress Coronavirus Replication, Validating Mac1 as an Antiviral Target](https://pubs.acs.org/doi/abs/10.1021/acs.jmedchem.3c02451), Wazir et al., J. Med. Chem. 2024, 67, 8, 6519–6536 (10.1021/acs.jmedchem.3c02451)
