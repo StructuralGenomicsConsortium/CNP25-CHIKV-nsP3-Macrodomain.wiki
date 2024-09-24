@@ -24,3 +24,6 @@ The structure of CHIKV nsP3MD-SRI-43750 and the docking results of SRI-43750 bou
 
 a) Co-crystal structure of CHIKV nsPMD-SRI-43750 (PDB ID: 6W8M). b) Docking model of SRI-43750 in the macrodomain of VEEV (PDB ID: 3GQO) [2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2698539/). c) Docking result of SRI-43750 in the macrodomain of SARS (PDB ID: 2FAV) [3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1563857/). d) Docking model of SRI-43750 in the macrodomain of MERS (PDB ID: 5HOL) [4](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7113668/). e) Docking model of SRI-43750 in the macrodomain of SARS-CoV-2 (PDB ID: 6W02) [3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1563857/). The conserved residues interacting with SRI-43750 in the macrodomain structures of alphaviruses and coronaviruses are highlighted in yellow sticks and SRI-43750 shown in cyan sticks in all structures. Hydrogen bonds, hydrophobic contacts, and π-π stacking are indicated by cyan, orange, and dark green dashed lines respectively.
 
+# Other Campaigns Against Viral Macrodomains
+
+Discovery of 2-Amide-3-methylester Thiophenes that Target SARS-CoV-2 Mac1 and Repress Coronavirus Replication, Validating Mac1 as an Antiviral Target, Wazir et al., J. Med. Chem. 2024, 67, 8, 6519–6536 (10.1021/acs.jmedchem.3c02451)
