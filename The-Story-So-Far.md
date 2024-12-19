@@ -26,11 +26,11 @@ On 15th April 2024, the XChem team visited us at UCL to discuss different aspect
 
 We obtained all the required data: the data of the [crystallography data that carried out by the DLS team](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/5) and the GCI and TSA data  which are carried out by  Wenjie Chen- UCL team and antiviral assay data which is carried out by our collaborator's team at University of North Carolina (UNC):  Marcia Sanders and Jack Sears.
 
-Based on this data, we nominated three hits
-![image](https://github.com/user-attachments/assets/0cc77f1e-07cc-4bd3-a410-34735a13cb9c)
-to carry out their analogues' synthesis in order to study the SAR and to expand their structures aiming to have extra binding interactions with the protein target to enhance the binding affinity, See here:
+The antiviral profiling of the compounds compounds is given at See here:
 https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/7#issuecomment-2413906224
-https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/8
+
+Overall, workflow of the project is presented in the figure below along with the suggested issue numbers that you can read for the expansion of each of the identified hits:
+![image](https://github.com/user-attachments/assets/181d5331-1d0e-4964-99f8-0d7429b081a8)
 
 
 
