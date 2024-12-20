@@ -32,7 +32,9 @@ https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/iss
 Overall, workflow of the project is presented in the figure below along with the suggested issue numbers that you can read for the expansion of each of the identified hits:
 ![image](https://github.com/user-attachments/assets/181d5331-1d0e-4964-99f8-0d7429b081a8)
 
-
+Click the links below to read about the work on the hits:
+[Issue #8](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/8)
+[Issue #9](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/9)
 
 
 
