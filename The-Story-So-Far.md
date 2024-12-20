@@ -30,12 +30,18 @@ The antiviral profiling of the compounds compounds is given at See here:
 https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/7#issuecomment-2413906224
 
 Overall, workflow of the project is presented in the figure below along with the suggested issue numbers that you can read for the expansion of each of the identified hits:
-![image](https://github.com/user-attachments/assets/181d5331-1d0e-4964-99f8-0d7429b081a8)
-
+![image](https://github.com/user-attachments/assets/55cbc8c7-72a8-4725-8ab3-fe9a7444e1a3)
 Click the links below to read about the work on the hits:
-[Issue #8](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/8)
-[Issue #9](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/9)
 
+[Issue #8: Hit expansion: RA-0188454](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/8)
+
+[Issue #9: Hit expansion: RA-0188437](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/9)
+
+[Issue #10: Hit expansion of RA-0188499 & RA-0188476](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/10)
+
+[Issue #11: Hit expansion of RA-0188455](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/11)
+
+[Issue#12: CAR](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/12)
 
 
 
