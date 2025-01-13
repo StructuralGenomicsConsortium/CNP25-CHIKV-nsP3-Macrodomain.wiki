@@ -29,7 +29,8 @@ We obtained all the required data: the data of the [crystallography data that ca
 The antiviral profiling of the compounds compounds is given at See here:
 https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/7#issuecomment-2413906224
 
-Overall, workflow of the project is presented in the figure below along with the suggested issue numbers that you can read for the expansion of each of the identified hits:
+### Overall workflow 
+of the project is presented in the figure below along with the suggested issue numbers that you can read for the expansion of each of the identified hits:
 ![image](https://github.com/user-attachments/assets/55cbc8c7-72a8-4725-8ab3-fe9a7444e1a3)
 Click the links below to read about the work on the hits:
 
