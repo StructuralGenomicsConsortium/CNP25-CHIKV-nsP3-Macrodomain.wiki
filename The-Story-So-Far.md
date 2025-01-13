@@ -35,5 +35,7 @@ Click the links below to read about the work on the hits:
 
 |[Issue #8: Hit expansion: RA-0188454](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/8)|[Issue #10: Hit expansion of RA-0188499 & RA-0188476](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/10)|[Issue #9: Hit expansion: RA-0188437](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/9) |[Issue #11: Hit expansion of RA-0188455](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/11)| [Issue#12: CAR](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/12)|
 | :---: | :----:|:----: |:---:| :---: | 
-|Pyrrole, tertrazole, thiazole variations by Hadia expansion 1|Expansion on the RHS|variation on LHS|variation on LHS||
+|Pyrrole, tertrazole, thiazole variations by Hadia expansion 1|Expansion on the RHS|variation on LHS|variation on LHS|amidation, Suzuki, SNAr, BH reactions|
 |thiazole to trizole|Expansion in the middle||||
+
+
