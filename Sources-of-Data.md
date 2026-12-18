@@ -1,3 +1,8 @@
+Mary Ross's [Lab Notebook]().
+
+[Master List]() of all the molecules in this project.
+
+
 Target meeting's slides (7 Dec 2023) [20231207 DLS CHIKV Macrodomain.pptx](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/files/13932919/20231207.DLS.CHIKV.Macrodomain.pptx)
 
 [CMD23-01188 - NCATS protein - not used.docx](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/files/13932920/CMD23-01188.-.NCATS.protein.-.not.used.docx)
