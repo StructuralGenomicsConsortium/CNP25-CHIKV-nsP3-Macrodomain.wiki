@@ -16,6 +16,12 @@
 
 [[Fragment Screen and Data Analysis]]
 
+### NMR Fragment Screen
+
+[[Results of the Screen]]
+
+[[NMR Fragment Screen Protocols]]
+
 ### Fragment Progression
 
 [[Fast Forward Fragment Approach]]
