@@ -1,6 +1,6 @@
 Mary Ross's [Lab Notebook]().
 
-[Master List]() of all the molecules in this project.
+[Master List]() of all the molecules in this project. This uses the same numbering convention as the [Mycetos project](https://github.com/OpenSourceMycetoma/MycetOS-Tech-Ops/wiki/The-Molecule-Numbering-Convention).
 
 Isolated Files:
 
