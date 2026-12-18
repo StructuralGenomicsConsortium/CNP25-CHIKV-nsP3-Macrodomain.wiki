@@ -10,6 +10,6 @@ The compound was then sent to the Diamond Light Source for soaking and tested by
 
 <a href="url"><img src="https://github.com/user-attachments/assets/0a04b3d5-7714-46d5-9f5c-1794f12f4aaf" align="centre" width="450" ></a>
 
-This hit was taken further as part of a fragment merge with a molecule identified in the crystallographic screen.
+This hit was taken further as part of a fragment merge with a molecule identified in the crystallographic screen. See [Issue 9](https://github.com/StructuralGenomicsConsortium/CNP25-CHIKV-nsP3-Macrodomain/issues/9).
 
---Need link to Ed thesis and other issues. 
+--Need link to Ed thesis. 
