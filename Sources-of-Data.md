@@ -1,4 +1,4 @@
-Mary Ross's [Lab Notebook]().
+Mary Ross's [Lab Notebook](https://github.com/maryross8/CHIKV-Project-.git).
 
 [Master List]() of all the molecules in this project. This uses the same numbering convention as the [Mycetos project](https://github.com/OpenSourceMycetoma/MycetOS-Tech-Ops/wiki/The-Molecule-Numbering-Convention).
 
